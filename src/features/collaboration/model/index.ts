@@ -1,5 +1,3 @@
-import { BoardElement } from '@/shared/types';
-
 export interface RealTimeCollaborationModel {
   connectedUsers: string[];
   isConnected: boolean;

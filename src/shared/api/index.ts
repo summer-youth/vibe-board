@@ -1,5 +1,4 @@
-// Supabase API
-export * from './supabase';
+// Shared API exports
+// Currently empty - add exports as needed
 
-// API Types
-export * from './types/api'; 
+export {}; 

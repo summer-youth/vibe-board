@@ -1,0 +1,2 @@
+// Board grid configuration
+

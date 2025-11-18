@@ -1,39 +1,21 @@
-// 공유 타입 정의
-export interface User {
-  id: string;
-  email: string;
-  name?: string;
-  avatar_url?: string;
-  created_at: string;
-}
+/**
+ * Shared Types
+ * FSD 구조에 맞게 도메인별로 타입 분리
+ */
 
-export interface Board {
-  id: string;
-  name: string;
-  owner_id: string;
-  created_at: string;
-  updated_at: string;
-}
+// User 도메인 타입
+export type { User, UserMetadata, AuthState } from './user';
 
-export interface BoardElement {
-  id: string;
-  board_id: string;
-  user_id: string;
-  type: 'note' | 'image';
-  content: string;
-  position: { x: number; y: number };
-  size: { width: number; height: number };
-  color?: string;
-  created_at: string;
-  updated_at: string;
-}
+// Board 도메인 타입
+export type { Board, CreateBoardInput, UpdateBoardInput } from './board';
 
-export interface Position {
-  x: number;
-  y: number;
-}
-
-export interface Size {
-  width: number;
-  height: number;
-} 
+// Element 도메인 타입
+export type {
+  ElementType,
+  Position,
+  Size,
+  NoteColor,
+  BoardElement,
+  CreateElementInput,
+  UpdateElementInput,
+} from './element';

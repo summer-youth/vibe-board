@@ -1,6 +1,7 @@
 'use client';
 
 import { ReactNode } from 'react';
+import { AuthProvider } from './AuthProvider';
 
 interface AppProviderProps {
   children: ReactNode;
@@ -8,8 +9,8 @@ interface AppProviderProps {
 
 export function AppProvider({ children }: AppProviderProps) {
   return (
-    <div className="app-provider">
+    <AuthProvider>
       {children}
-    </div>
+    </AuthProvider>
   );
 } 

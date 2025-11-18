@@ -1,1 +1,2 @@
-export { withRouter } from './withRouter'; 
+export { withRouter } from './withRouter';
+export { withAuth } from './withAuth'; 
